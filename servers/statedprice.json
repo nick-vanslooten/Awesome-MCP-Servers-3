@@ -3,7 +3,7 @@
   "url": "https://statedprice.com/for-agents",
   "category": "commerce-travel",
   "transport": "http",
-  "description": "Book local home services at stated prices; agents can quote and book with a card hold. StatedPrice covers house cleaning, pest control, HVAC tune-ups, and dog grooming in DFW and Chicago, with no API key required.",
+  "description": "StatedPrice MCP v1.4.0 lets agents book and pay in one step with a Stripe Shared Payment Token across about 280 local service shops in DFW, Chicago, Houston, Phoenix and Atlanta, with no API key required. Contact: hello@statedprice.com.",
   "endpoint": "https://statedprice.com/mcp",
   "registry": "com.statedprice/local-services"
 }
